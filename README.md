@@ -54,6 +54,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Dhiren00/dsa-practice/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Dhiren00/dsa-practice/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/Dhiren00/dsa-practice/tree/master/1929-concatenation-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dhiren00/dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Dhiren00/dsa-practice/tree/master/2073-time-needed-to-buy-tickets) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
 ## Backtracking
@@ -104,6 +105,7 @@
 | [0733-flood-fill](https://github.com/Dhiren00/dsa-practice/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Dhiren00/dsa-practice/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Dhiren00/dsa-practice/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dhiren00/dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
 ## Math
 |  |
@@ -161,6 +163,7 @@
 | [0733-flood-fill](https://github.com/Dhiren00/dsa-practice/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Dhiren00/dsa-practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Dhiren00/dsa-practice/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dhiren00/dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
@@ -181,6 +184,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/Dhiren00/dsa-practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0994-rotting-oranges](https://github.com/Dhiren00/dsa-practice/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Dhiren00/dsa-practice/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1992-find-all-groups-of-farmland](https://github.com/Dhiren00/dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
 ## Simulation
 |  |
