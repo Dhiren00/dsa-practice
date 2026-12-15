@@ -484,4 +484,8 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Dhiren00/dsa-practice/tree/master/0787-cheapest-flights-within-k-stops) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/Dhiren00/dsa-practice/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
