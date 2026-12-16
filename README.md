@@ -58,6 +58,7 @@
 | [1992-find-all-groups-of-farmland](https://github.com/Dhiren00/dsa-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Dhiren00/dsa-practice/tree/master/2073-time-needed-to-buy-tickets) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Dhiren00/dsa-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Backtracking
 |  |
 | ------- |
@@ -137,6 +138,7 @@
 | [0542-01-matrix](https://github.com/Dhiren00/dsa-practice/tree/master/0542-01-matrix) |
 | [0746-min-cost-climbing-stairs](https://github.com/Dhiren00/dsa-practice/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Dhiren00/dsa-practice/tree/master/0787-cheapest-flights-within-k-stops) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Dhiren00/dsa-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Depth-First Search
 |  |
 | ------- |
