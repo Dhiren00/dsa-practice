@@ -59,6 +59,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/Dhiren00/dsa-practice/tree/master/2073-time-needed-to-buy-tickets) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Dhiren00/dsa-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Dhiren00/dsa-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Backtracking
 |  |
 | ------- |
@@ -501,4 +502,8 @@
 | [0584-find-customer-referee](https://github.com/Dhiren00/dsa-practice/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Dhiren00/dsa-practice/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Dhiren00/dsa-practice/tree/master/1757-recyclable-and-low-fat-products) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Dhiren00/dsa-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
