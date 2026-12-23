@@ -101,6 +101,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/Dhiren00/dsa-practice/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dhiren00/dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Dhiren00/dsa-practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Matrix
 |  |
 | ------- |
@@ -132,6 +133,7 @@
 | [0257-binary-tree-paths](https://github.com/Dhiren00/dsa-practice/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/Dhiren00/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dhiren00/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -246,6 +248,7 @@
 | [0645-set-mismatch](https://github.com/Dhiren00/dsa-practice/tree/master/0645-set-mismatch) |
 | [0912-sort-an-array](https://github.com/Dhiren00/dsa-practice/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dhiren00/dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -258,6 +261,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Dhiren00/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/Dhiren00/dsa-practice/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dhiren00/dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -332,6 +336,7 @@
 |  |
 | ------- |
 | [0134-gas-station](https://github.com/Dhiren00/dsa-practice/tree/master/0134-gas-station) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Tree
 |  |
 | ------- |
