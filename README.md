@@ -123,6 +123,7 @@
 | [0013-roman-to-integer](https://github.com/Dhiren00/dsa-practice/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Dhiren00/dsa-practice/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Dhiren00/dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0319-bulb-switcher](https://github.com/Dhiren00/dsa-practice/tree/master/0319-bulb-switcher) |
 ## String
 |  |
 | ------- |
@@ -521,4 +522,8 @@
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Dhiren00/dsa-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Dhiren00/dsa-practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
