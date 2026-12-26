@@ -62,6 +62,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/Dhiren00/dsa-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Dhiren00/dsa-practice/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Dhiren00/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Dhiren00/dsa-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Backtracking
 |  |
@@ -102,6 +103,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dhiren00/dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Dhiren00/dsa-practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Dhiren00/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -206,6 +208,7 @@
 | [1929-concatenation-of-array](https://github.com/Dhiren00/dsa-practice/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Dhiren00/dsa-practice/tree/master/2073-time-needed-to-buy-tickets) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
+| [3842-toggle-light-bulbs](https://github.com/Dhiren00/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -250,6 +253,7 @@
 | [0912-sort-an-array](https://github.com/Dhiren00/dsa-practice/tree/master/0912-sort-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dhiren00/dsa-practice/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Dhiren00/dsa-practice/tree/master/3842-toggle-light-bulbs) |
 ## Doubly-Linked List
 |  |
 | ------- |
