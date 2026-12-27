@@ -126,6 +126,7 @@
 | [0070-climbing-stairs](https://github.com/Dhiren00/dsa-practice/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Dhiren00/dsa-practice/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0319-bulb-switcher](https://github.com/Dhiren00/dsa-practice/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/Dhiren00/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -137,6 +138,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Dhiren00/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dhiren00/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Dhiren00/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -209,6 +211,7 @@
 | [2073-time-needed-to-buy-tickets](https://github.com/Dhiren00/dsa-practice/tree/master/2073-time-needed-to-buy-tickets) |
 | [2596-check-knight-tour-configuration](https://github.com/Dhiren00/dsa-practice/tree/master/2596-check-knight-tour-configuration) |
 | [3842-toggle-light-bulbs](https://github.com/Dhiren00/dsa-practice/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Dhiren00/dsa-practice/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
