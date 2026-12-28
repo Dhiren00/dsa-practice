@@ -136,6 +136,7 @@
 | [0131-palindrome-partitioning](https://github.com/Dhiren00/dsa-practice/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/Dhiren00/dsa-practice/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/Dhiren00/dsa-practice/tree/master/0387-first-unique-character-in-a-string) |
+| [0394-decode-string](https://github.com/Dhiren00/dsa-practice/tree/master/0394-decode-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dhiren00/dsa-practice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Dhiren00/dsa-practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Dhiren00/dsa-practice/tree/master/3894-traffic-signal-color) |
@@ -234,6 +235,7 @@
 | [0002-add-two-numbers](https://github.com/Dhiren00/dsa-practice/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Dhiren00/dsa-practice/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Dhiren00/dsa-practice/tree/master/0206-reverse-linked-list) |
+| [0394-decode-string](https://github.com/Dhiren00/dsa-practice/tree/master/0394-decode-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -284,6 +286,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/Dhiren00/dsa-practice/tree/master/0173-binary-search-tree-iterator) |
 | [0225-implement-stack-using-queues](https://github.com/Dhiren00/dsa-practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Dhiren00/dsa-practice/tree/master/0232-implement-queue-using-stacks) |
+| [0394-decode-string](https://github.com/Dhiren00/dsa-practice/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/Dhiren00/dsa-practice/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Dhiren00/dsa-practice/tree/master/0503-next-greater-element-ii) |
 | [0636-exclusive-time-of-functions](https://github.com/Dhiren00/dsa-practice/tree/master/0636-exclusive-time-of-functions) |
