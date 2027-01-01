@@ -437,6 +437,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Dhiren00/dsa-practice/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Dhiren00/dsa-practice/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Dhiren00/dsa-practice/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/Dhiren00/dsa-practice/tree/master/0278-first-bad-version) |
 | [0493-reverse-pairs](https://github.com/Dhiren00/dsa-practice/tree/master/0493-reverse-pairs) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Dhiren00/dsa-practice/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Dhiren00/dsa-practice/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -542,4 +543,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Dhiren00/dsa-practice/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Dhiren00/dsa-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
